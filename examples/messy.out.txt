@@ -1,0 +1,5 @@
+4 row(s): 4 error(s), 0 warning(s)
+  MSCU1234567: error: out-of-range: row 1: reading -12.0 C is 6.0 C from set-point -18.0 C (tolerance 1.0 C)
+  TCLU7654321: error: missing-actual: row 2: temperature is empty
+  CAIU1111111: error: unknown-unit: row 3: 'F' is not Celsius (Fahrenheit is not converted in 0.1.0)
+  CAIU2222222: error: bad-number: row 4: not a number: 'warm'

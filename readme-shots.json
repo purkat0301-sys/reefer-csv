@@ -1,0 +1,18 @@
+{
+  "shots": [
+    {
+      "output": "docs/messy.svg",
+      "command": ["reefer-csv", "examples/readings.csv"],
+      "expect_exit": 1,
+      "cols": 110,
+      "title": "reefer-csv examples/readings.csv"
+    },
+    {
+      "output": "docs/clean.svg",
+      "command": ["reefer-csv", "examples/readings-clean.csv"],
+      "expect_exit": 0,
+      "cols": 80,
+      "title": "reefer-csv examples/readings-clean.csv"
+    }
+  ]
+}
