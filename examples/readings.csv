@@ -1,0 +1,5 @@
+container,setpoint,temp,unit
+MSCU1234567,-18.0,-12.0,C
+TCLU7654321,-18.0,,C
+CAIU1111111,32,34,F
+CAIU2222222,-18.0,warm,C
